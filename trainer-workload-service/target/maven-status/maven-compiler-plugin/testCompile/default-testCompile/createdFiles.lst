@@ -1,0 +1,4 @@
+com\gym\workload\bdd\CucumberSpringConfiguration.class
+com\gym\workload\bdd\TrainerWorkloadComponentCucumberTest.class
+com\gym\workload\bdd\WorkloadStepDefinitions.class
+com\gym\workload\service\TrainerTrainingSummaryServiceTest.class

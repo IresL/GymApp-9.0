@@ -1,0 +1,3 @@
+com\gym\integration\bdd\CucumberSpringConfiguration.class
+com\gym\integration\bdd\GymAppIntegrationCucumberTest.class
+com\gym\integration\bdd\IntegrationStepDefinitions.class
